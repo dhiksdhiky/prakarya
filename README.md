@@ -11,7 +11,7 @@ Isi repo ini rencananya bakal saya cicil bertahap sesuai urutan waktu saya belaj
 ### 1. [01-vba-excel](./01-vba-excel) (2021 - 2022)
 Kumpulan project waktu pertama kali kenal dan ngulik VBA Excel (zaman sebelum ada AI, masih modal cari-cari di YouTube, artikel web, sama Stack Overflow).
 - **[01-helper-spt-1770](./01-vba-excel/01-helper-spt-1770):** Excel helper buat bantu asistensi SPT Tahunan 1770 & E-Form (hitung otomatis PP 23 dua arah, bikin file CSV & PDF lampiran sekali klik, simulasi goal seek, sampai ambil token dari web internal).
-- **02-inventaris-kp2kp:** *(menyusul)* Aplikasi pencatatan stok barang & souvenir kantor pakai UserForm.
+- **[02-inventaris-kp2kp](./01-vba-excel/02-inventaris-kp2kp):** Aplikasi pencatatan stok barang & souvenir kantor pakai UserForm (lengkap dengan pilih petugas di awal, kode barang otomatis, upload/preview foto barang, log mutasi, dan soft-delete).
 - **03-formulir-tpt-otomatis:** *(menyusul)* Alat bantu cetak belasan jenis formulir permohonan WP otomatis beserta daftar syaratnya.
 - **04-billing-dan-pengantar-pos:** *(menyusul)* Rekap kode billing bulanan dan cetak label alamat amplop pos.
 
