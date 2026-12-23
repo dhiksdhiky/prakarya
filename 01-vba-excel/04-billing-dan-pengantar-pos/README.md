@@ -18,7 +18,7 @@ Isinya simpel banget:
 
 ---
 
-### 2. Pengantar Pos & Cetakan Tempelan Amplop (`Pengantar Pos pinrang.xlsm`)
+### 2. Pengantar Pos & Cetakan Tempelan Amplop (`Pengantar Pos pinrang.xls`)
 
 Project receh yang sebenernya gak jadi dipakai sama sekali waktu itu. Berawal dari stok amplop kaca (yang bolong bagian nama dan alamat) di kantor lagi habis, akhirnya saya iseng bikin automasi buat mengubah daftar panjang alamat penerima surat dinas jadi 2 output sekaligus:
 1. **Daftar Pengeposan Surat Dinas Pemerintah (`Surat (2)`)** buat kelengkapan administrasi dan tanda terima ke bagian umum / kantor pos.
@@ -34,7 +34,7 @@ Project receh yang sebenernya gak jadi dipakai sama sekali waktu itu. Berawal da
 
 File aplikasi dan video demo singkatnya ada di sini:
 - **[`BILLING BANYAK.xlsm`](./BILLING%20BANYAK.xlsm)** (file Excel rekap kode billing).
-- **[`Pengantar Pos pinrang.xlsm`](./Pengantar%20Pos%20pinrang.xlsm)** (file Excel daftar pengeposan & label amplop; seluruh nomor telepon sudah disamarkan jadi dummy dan sheet data non-publik sudah dibersihkan).
+- **[`Pengantar Pos pinrang.xls`](./Pengantar%20Pos%20pinrang.xls)** (file Excel daftar pengeposan & label amplop, VBA sudah terbuka tanpa password; seluruh nomor telepon sudah disamarkan jadi dummy dan sheet data non-publik sudah dibersihkan).
 - **[`pengantar-pos-demo.mp4`](./pengantar-pos-demo.mp4)** (video demo singkat cara kerja generator pengantar pos & label amplop).
 
 Seluruh skrip VBA dari kedua file juga sudah saya export ke folder [`src/`](./src) supaya bisa langsung dibaca di GitHub:
